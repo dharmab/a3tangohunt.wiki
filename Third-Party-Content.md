@@ -98,6 +98,6 @@ Now (re)open the mission in the Arma 3 mission editor and export it to multiplay
 
 # Getting Your Favorite Mod Added to The Official Steam Workshop Version
 
-If you've added support for a popular mod, I'd like to include it in the Steam Workshop version! If you're using GitHub, send me a pull request. If not, send me an email with the subject line "Tango Hunt Mod Support for <name of mod>". You can find my contact info at http://www.dharmab.com.
+If you've added support for a popular mod, I'd like to include it in the Steam Workshop version! If you're using GitHub, send me a pull request. If not, send me an email with the subject line "Tango Hunt Mod Support for (name of mod)" and the code attached in a ZIP. You can find my contact info at http://www.dharmab.com.
 
 Bear in mind that I reserve the right to accept or deny inclusion of your template. As a general rule, I want each template in the official version to require only one modpack- i.e., no mix-and-matched mods. Also, if templates I didn't create break in the future due to mod updates, I'll probably just disable them rather than try to maintain lots of templates for various mods.
