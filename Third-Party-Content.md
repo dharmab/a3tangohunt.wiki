@@ -77,7 +77,7 @@ class Faction
 {
 	title    = "Enemy Faction";
 	values[] = {0, 1, 2, 3, 4};
-	texts[]  = {"NATO", "CSAT", "AAF", "FIA", , "Latverian Army (Requires Doctor Doom's Latverian Army mod"};
+	texts[]  = {"NATO", "CSAT", "AAF", "FIA", "Latverian Army (Requires Doctor Doom's Latverian Army mod"};
 	default  = 1;
 };
 ````
