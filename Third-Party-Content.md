@@ -10,7 +10,7 @@ Say you want to add support for Doctor Doom's Latverian Army mod. First, create 
 
 You'll need to know the item classnames to fill in. If you don't know the classnames, an easy way to find them is through the Virtual Arsenal. Launch Arma 3 with the mods loaded and click LEARN>VIRTUAL ARSENAL. Use the Virtual Arsenal interface to add the uniform, vest, weapon, pistol, and so on you'd like this faction to use. When you're done, click EXPORT. This will copy an SQF script to your clipboard. Open a text editor and paste to read the script. By examining the script, you can figure out the item classnames and fill them into the template. Repeat this with the various items you want until the template is filled out.
 
-Note that some mods and content ported from Arma 2 won't show up in the editor. This means that content can't be used in Tango Hunt. However, you can mix and match Arma 2 and Arma 3 content in the same template- e.g. use weapons from Arma 2 with uniforms and vests from Arma 3.
+Note that some mods and content ported from Arma 2 won't show up in the arsenal. This means that content can't be used in Tango Hunt. However, you can mix and match Arma 2 and Arma 3 content in the same template- e.g. use weapons from Arma 2 with uniforms and vests from Arma 3.
 
 Once your template is made, save it and edit the following files:
 
