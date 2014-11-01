@@ -1,10 +1,25 @@
 Tango Hunt can be customized though the mission parameters in the lobby screen.
 
+## Player Faction
+
+* NATO: The players can select from NATO loadouts.
+* CSAT: The players can select from CSAT loadouts.
+* AAF The players can select from AAF loadouts.
+* FIA: The players can select from FIA loadouts. Note that these loadouts have less advanced equipment.
+* United States Army (Requires RHS: Escalation): The players can select from RHS-USF loadouts. This requires [RHS: Escalation](http://www.rhsmods.org/mods/escal).
+* Russian Ground Forces (Requires RHS: Escalation): The players can select from RHS-AFRF loadouts. This requires [RHS: Escalation](http://www.rhsmods.org/mods/escal).
+
 ## Enemy Faction
 
+* NATO: The enemy force will consist of NATO units.
 * CSAT: The enemy force will consist of CSAT units.
 * AAF: The enemy force will consist of AAF units.
-* FIA: The enemy force will consist of FIA guerillas. These are easier than the other factions as they lack body armor or night vision.
+* FIA: The enemy force will consist of FIA guerillas. This faction has less advanced equipment.
+* United States Army (Requires RHS: Escalation): The enemy force will consist of RHS-USF units. This requires [RHS: Escalation](http://www.rhsmods.org/mods/escal).
+* Russian Ground Forces (Requires RHS: Escalation): The enemy force will consist of RHS-AFRF units. This requires [RHS: Escalation](http://www.rhsmods.org/mods/escal).
+* African Pirates (Requires CAF Aggressors): The enemy force will consist of CAF Pirates. This faction has less advanced equipment. This requires [CAF Aggressors](http://forums.bistudio.com/showthread.php?172069-Arma3-AGGRESSORS).
+* Middle Eastern Tribal Fighters (Requires CAF Aggressors): The enemy force will consist of CAF Tribal Fighters. This faction has less advanced equipment. This requires [CAF Aggressors](http://forums.bistudio.com/showthread.php?172069-Arma3-AGGRESSORS).
+* East European Rebels (Requires CAF Aggressors): The enemy force will consist of CAF Rebels. This faction has less advanced equipment. This requires [CAF Aggressors](http://forums.bistudio.com/showthread.php?172069-Arma3-AGGRESSORS).
 
 ## Enemy Scaling
 
@@ -46,7 +61,7 @@ Tango Hunt can be customized though the mission parameters in the lobby screen.
 * Full: The moon will be full. Night missions will be quite bright.
 
 ## Weather Conditions
-* Random: Weather conditions will be randomzied. This does not chose one of the other options at random. It generates weather conditions in an intelligent manner.
+* Random: Weather conditions will be randomized. This does not chose one of the other options at random. It generates weather conditions in an intelligent manner.
 * Clear: The weather will be clear and sunny.
 * Partly cloudy: The weather will be sunny with some clouds.
 * Cloudy: Clouds will cover most of the sky.
@@ -59,5 +74,7 @@ Tango Hunt can be customized though the mission parameters in the lobby screen.
 * Real Time: Red dots will appear on the map. Each marker indicates that an enemy is within 25 meters. The markers refresh about every 5 seconds. Used primarily for debuggging, but may also be useful when playing solo.
 
 ## Allow Underwater Insertion
+*Removed in 1.1.0*
+
 * Disabled: The players will always spawn on land with the normal soldier loadouts. This setting is not recommended. It is possible for the players to spawn on a different landmass than the enemies. This is normally quite rare but is more frequent when this setting is used.
 * Enabled: The players may spawn in water with diver loadouts. The recommended setting.
