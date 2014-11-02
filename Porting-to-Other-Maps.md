@@ -8,4 +8,4 @@ While Tango Hunt is only officially supported on Bohemia Interactive's Altis map
 1. Click the open icon and open the a3tangohunt mission.
 1. Click the export icon and export the mission to multiplayer missions.
 
-You can now host the mission on the Stratis map. If you would like to distribute the exported mission (e.g. upload to a server) you can find the PBO file in your Arma 3 game directory inside the `mpmissions folder.
+You can now host the mission on the Stratis map. If you would like to distribute the exported mission (e.g. upload to a server) you can find the PBO file in your Arma 3 game directory inside the `mpmissions` folder.
