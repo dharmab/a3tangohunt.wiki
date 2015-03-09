@@ -52,7 +52,7 @@ _FACTION_TABLE = ["a3_nato", "a3_csat", "a3_aaf", "a3_fia", "doom_latveria"];
 
 That's it! Open the mission in the mission editor and export it to multiplayer missions. You should now be able to select the new faction as a playable faction.
 
-#  Allowing Enemies to Spawn With Modded Weapons and Equipment
+#  Allowing Enemies to Spawn as Modded Units
 
 What about adding the faction as an enemy option? That's even easier. Open `fn_spawnEnemies.sqf` and add a new block to the switch statement. Fill in the enemy type variables with the class names of the appropriate enemy for that faction. (You can find a list in the Config Viewer in the Arma 3 mission editor, in CfgVehicles). The naming convention for the case string is `"<SHORT MOD OR AUTHOR NAME> <FACTION ACRONYM>"`. For the Latveria example, a good case name would be `"DOOM LA"`.
 
