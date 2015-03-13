@@ -103,7 +103,7 @@ If you've added support for a popular mod, I'd like to include it in the Steam W
 
 Bear in mind that I reserve the right to accept or deny inclusion of your template. As a general rule, I want each template in the official version to require only one modpack- i.e., no mix-and-matched mods. Also, if templates I didn't create break in the future due to mod updates, I'll probably just disable them rather than try to maintain lots of templates for various mods.
 
-# 1.3.0 System
+# 2.0.0 System
 
 The Faction Templates system is significantly modified in 1.3.0. Templates now list equipment and vehicle classnames. This makes it easier to add a faction to both the player and enemy sides.
 
