@@ -2,13 +2,13 @@ Third-party content is supported via the Faction Templates system. A faction tem
 
 # Writing a template 
 
-Templates are located in the `a3tangohunt.altis/factions` directory. The naming convention is `author_faction.sqf`, e.g. `doom_latveria.sqf`. The contents of the template are an associate array (an array of arrays where each sub-array consists of a key and a value. The keys and their appropriate values are:
+Templates are located in the `a3tangohunt.altis/factions` directory. The naming convention is `author_faction.sqf`. The contents of the template are an associative array (an array of arrays where each sub-array consists of a key and a value. The keys and their appropriate values are:
 
 key|purpose|example value|applies to
 ---|-----|-------|----------
 `uniform`|uniform|`U_B_CombatUniform_mcam`|all players
 `vest`|vest or plate carrier|`V_PlateCarrier2_rgr`|all players except grenadiers
-`vest_gl`|grenadier's vest or plate carrier|`V_PlateCarrierGL_rgr`|layers who select Grenadier loadout
+`vest_gl`|grenadier's vest or plate carrier|`V_PlateCarrierGL_rgr`|players who select Grenadier loadout
 `backpack`|backpack|`B_AssaultPack_mcamo`|all players
 `headgear`|helmet or headgear. (may be set to empty string for no headgear)|`H_HelmetB`|all players
 `goggles`|night vision goggles (may be set to empty string for no goggles)|`NVGoggles`|all players
