@@ -8,6 +8,19 @@ Tango Hunt can be customized though the mission parameters in the lobby screen.
 * FIA: The players can select from FIA loadouts. Note that these loadouts have less advanced equipment.
 * United States Army (Requires RHS: Escalation): The players can select from RHS-USF loadouts. This requires [RHS: Escalation](http://www.rhsmods.org/mods/escal).
 * Russian Ground Forces (Requires RHS: Escalation): The players can select from RHS-AFRF loadouts. This requires [RHS: Escalation](http://www.rhsmods.org/mods/escal).
+* Insurgents (Requires Escalation): The players can select from generic insurgent loadouts.  This requires [RHS: Escalation](http://www.rhsmods.org/mods/escal). Note that these loadouts have less advanced equipment.
+
+## Number of Player Light Vehicles
+
+Sets the number of light vehicles the players will receive. Light vehicles are typically trucks or MRAPs with machine gun turrets. The vehicles will appear near the player spawn point.
+
+## Number of Player APCs
+
+Sets the number of APCs the players will receive. APCs are typically wheeled or tracked armored vehicles that can carry infantry units. Some factions do not have APCs- these factions will receive multiple light vehicles instead. The vehicles will appear near the player spawn point.
+
+## Number of Player Tanks
+
+Sets the number of tanks the players will receive. Tanks are typically the faction's main battle tank. Some factions do not have tanks- these factions will receive multiple APCs or light vehicles instead. The vehicles will appear near the player spawn point. 
 
 ## Enemy Faction
 
@@ -17,17 +30,33 @@ Tango Hunt can be customized though the mission parameters in the lobby screen.
 * FIA: The enemy force will consist of FIA guerillas. This faction has less advanced equipment.
 * United States Army (Requires RHS: Escalation): The enemy force will consist of RHS-USF units. This requires [RHS: Escalation](http://www.rhsmods.org/mods/escal).
 * Russian Ground Forces (Requires RHS: Escalation): The enemy force will consist of RHS-AFRF units. This requires [RHS: Escalation](http://www.rhsmods.org/mods/escal).
-* African Pirates (Requires CAF Aggressors): The enemy force will consist of CAF Pirates. This faction has less advanced equipment. This requires [CAF Aggressors](http://forums.bistudio.com/showthread.php?172069-Arma3-AGGRESSORS).
-* Middle Eastern Tribal Fighters (Requires CAF Aggressors): The enemy force will consist of CAF Tribal Fighters. This faction has less advanced equipment. This requires [CAF Aggressors](http://forums.bistudio.com/showthread.php?172069-Arma3-AGGRESSORS).
-* East European Rebels (Requires CAF Aggressors): The enemy force will consist of CAF Rebels. This faction has less advanced equipment. This requires [CAF Aggressors](http://forums.bistudio.com/showthread.php?172069-Arma3-AGGRESSORS).
+* Insurgents (Requires Escalation): The enemy force will consist of RHS insurgent units.  This requires [RHS: Escalation](http://www.rhsmods.org/mods/escal). This faction has less advanced equipment.
 
-## Enemy Scaling
+## Number of Enemy Infantry
 
-* Easy: A little more than one enemy per player.
-* Normal: Between one and two enemies per player. The recommended setting for medium to large groups.
-* Hard: Around two enemies per player. Recommended for small groups, or groups looking for a challenge.
-* Very Hard: Around three enemies per player.
-* Ultra Hard: Over four enemies per player.
+Sets the number of enemy infantry that will spawn. If Auto-Balance is selected, the number of enemies will scale to the number of players based on the Enemy Scaling parameter. Otherwise, the selected number is the approximate number of enemies that will spawn.
+
+## Number of Enemy Light Vehicles
+
+Sets the number of enemy light vehicles that will spawn. If Auto-Balance is selected, the number of enemy light vehicles will equal the number selected in the Number of Player Light Vehicles parameter. Otherwise, the selected number of enemy light vehicles will spawn.
+
+## Number of Enemy APCs
+
+Sets the number of enemy APCs that will spawn. If Auto-Balance is selected, the number of enemy APCs will equal the number selected in the Number of Player APCs parameter. Otherwise, the selected number of enemy APCs will spawn. Some factions do not have APCs- these factions will receive multiple light vehicles instead. 
+
+## Number of Enemy tanks
+
+Sets the number of enemy tanks that will spawn. If Auto-Balance is selected, the number of enemy tanks will equal the number selected in the Number of Player Tanks parameter. Otherwise, the selected number of enemy tanks will spawn. Some factions do not have tanks- these factions will receive multiple APCs or light vehicles instead. 
+
+## Auto-Balance Scaling
+
+If the Number of Enemy Infantry parameter is set to Auto-Balance, this determines the scaling factor for enemy infantry.
+
+* Easy: Approximately one enemy infantry unit per player.
+* Normal: Approximately between one and two enemy infantry units per player. The recommended setting for medium to large groups.
+* Hard: Approximately two enemy infantry units per player. Recommended for small groups, or groups looking for a challenge.
+* Very Hard: Approximately three enemy infantry units per player.
+* Ultra Hard: Over four enemy infantry units per player.
 
 ## Enemy Behavior
 
@@ -38,13 +67,15 @@ Tango Hunt can be customized though the mission parameters in the lobby screen.
 * Stealth: The enemies will attempt to move covertly and spread out.
 
 ## Enemy Location
+
 * Anywhere: A random location anywhere on the island will be chosen. The recommended setting for detailed, dense terrains such as Altis and Chernarus, or terrains with few named locations such as Shapur or Utes.
 * Any Landmark: A random village, town or local landmark will be chosen. The recommended setting for sparser terrains such as Takistan.
 * Village: A random village. Recommended for those seeking mixed urban and open combat.
 * Town: A random town. Recommended for those seeking urban combat.
 
-## Time
-* Random: A random time will be chosen. This can be any time, not just one of the other options.
+## Time of Day
+
+* Random: A random start time will be chosen. This can be any time, not just one of the other options.
 * Midnight: The mission will start at 0000 hours.
 * Dawn: The mission will start at 0600 hours.
 * Morning: The mission will start at 0900 hours.
@@ -53,6 +84,7 @@ Tango Hunt can be customized though the mission parameters in the lobby screen.
 * Evening: The mission will start at 1800 hours.
 
 ## Phase of Moon
+
 * Random: One of the other options will be chosen at random.
 * New: The moon will be totally dark. Night missions will be in near total darkness.
 * Crescent: The moon will be dimly lit. Night missions will be quite dark.
@@ -61,20 +93,25 @@ Tango Hunt can be customized though the mission parameters in the lobby screen.
 * Full: The moon will be full. Night missions will be quite bright.
 
 ## Weather Conditions
+
 * Random: Weather conditions will be randomized. This does not chose one of the other options at random. It generates weather conditions in an intelligent manner.
 * Clear: The weather will be clear and sunny.
 * Partly cloudy: The weather will be sunny with some clouds.
 * Cloudy: Clouds will cover most of the sky.
 * Raining: Clouds will cover the sky and light rain will fall.
-* Thunderstorm: Clouds will cover the sky, heavy rain will fall and lightning will be common.
+* Thunderstorm: Clouds will cover the sky, heavy rain will fall and lightning strikes will be frequent.
 
 ## UAV Scan Mode
+
 * Disabled: No enemy markers will appear on the map.
 * Intermittent: Red dots will appear on the map. Each marker indicates that an enemy is within 100 meters. The markers refresh about every 90 seconds. The recommended setting, as it provides general locations of enemies without giving exact locations.
-* Real Time: Red dots will appear on the map. Each marker indicates that an enemy is within 25 meters. The markers refresh about every 5 seconds. Used primarily for debuggging, but may also be useful when playing solo.
+* Real Time: Red dots will appear on the map. Each marker indicates that an enemy is within 25 meters. The markers refresh about every 5 sec
 
-## Allow Underwater Insertion
-*Removed in 1.1.0*
+## Radio System
 
-* Disabled: The players will always spawn on land with the normal soldier loadouts. This setting is not recommended. It is possible for the players to spawn on a different landmass than the enemies. This is normally quite rare but is more frequent when this setting is used.
-* Enabled: The players may spawn in water with diver loadouts. The recommended setting.
+Set any radio mod being used here to allow users to talk to each other while spectating.
+
+* None: Select this option if a radio mod is not being used.
+* ACRE: Select this option if the ACRE port from ArmA 2 is being used. ACRE is not recommended and provided only for backwards compatibility. Strongly consider switching to ACRE2.
+* TFAR: Select this option if [Task Force Radio](http://radio.task-force.ru/en/) is being used.
+* ACRE2: Select this option if [ACRE2](http://forums.bistudio.com/showthread.php?182271-ACRE2-Public-Beta-Release) is being used.
