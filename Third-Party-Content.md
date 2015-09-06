@@ -2,7 +2,7 @@ Third-party content is supported via the Faction Templates system. A faction tem
 
 # Writing a template 
 
-Templates are located in the `a3tangohunt.altis/factions` directory. The naming convention is `author_faction.sqf`. The contents of the template are an associative array (an array of arrays where each sub-array consists of a key and a value. The keys and their appropriate values are:
+Templates are located in the `a3tangohunt.altis/factions` directory. The naming convention is `author_faction.sqf`. The contents of the template are an associative array (an array of arrays where each sub-array consists of a key and a value). The keys and their appropriate values are:
 
 key|purpose|example value|applies to
 ---|-----|-------|----------
@@ -48,9 +48,9 @@ key|purpose|example value|applies to
 `apc`|APC or IFV|`B_APC_Wheeled_01_cannon_F`|player and enemy APCs
 `tank`|tank|`B_MBT_01_cannon_F`|player and enemy tanks
 
-Once the template is created, it needs to be added to the template list. Edit `fn_getFactions.sqf` and add the new faction to the list. The name must be the same as the one used above.
+Once the template is created, it needs to be added to the template list. Edit `th/function/fn_getFactions.sqf` and add the new faction to the list. The name must be in the same `author_factionname` format use above.
 
-Finally, add appropriate entries in `description.ext`.
+Finally, add appropriate entries in `description.ext`. You will need to modify the `PlayerFaction` and `EnemyFaction` classes. Make sure that the order is the same as in `fn_getFactions.sqf` and that the `values[]` array is the correct length (e.g. if you add two more factions, extend the `values[]` array by two.
 
 # Getting your template included in the official release
 
